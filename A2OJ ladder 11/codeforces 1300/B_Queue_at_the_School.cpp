@@ -6,7 +6,7 @@ int main(){
     cin.tie(NULL);
 
     int n , k;
-    cin >> n >> k;
+    cin >> n >> k; 
 
     string str = "";
 
